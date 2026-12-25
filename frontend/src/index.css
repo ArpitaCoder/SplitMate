@@ -1,0 +1,128 @@
+
+:root {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+    /* Backgrounds */
+    --bg-main: #FFFFFF;
+    --bg-card: #FFFFFF;
+    --bg-secondary: #F4F4F4;
+    --bg-sidebar: #171717;
+    --bg-hover: #EEEEEE;
+
+    /* Brand / actions */
+    --accent: #171717;
+    --accent-hover: #333333;
+    --accent-text: #FFFFFF;
+
+    /* Text */
+    --text-primary: #171717;
+    --text-secondary: #666666;
+    --text-muted: #999999;
+    --text-sidebar: #FFFFFF;
+    --text-sidebar-muted: #AAAAAA;
+
+    /* Borders and status */
+    --border: #E5E5E5;
+    --danger: #D9534F;
+    --success: #438B69;
+
+    /* Layout */
+    --sidebar-width: 250px;
+    --topbar-height: 72px;
+
+    /* Shape and elevation */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+
+    --shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+    color: var(--text-primary);
+    background: var(--bg-main);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* DARK THEME */
+[data-theme="dark"] {
+    --bg-main: #171717;
+    --bg-card: #242424;
+    --bg-secondary: #2B2B2B;
+    --bg-sidebar: #0D0D0D;
+    --bg-hover: #333333;
+
+    --accent: #FFFFFF;
+    --accent-hover: #E5E5E5;
+    --accent-text: #171717;
+
+    --text-primary: #FFFFFF;
+    --text-secondary: #BBBBBB;
+    --text-muted: #888888;
+    --text-sidebar: #FFFFFF;
+    --text-sidebar-muted: #999999;
+
+    --border: #383838;
+
+    --shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+
+    color: var(--text-primary);
+    background: var(--bg-main);
+}
+
+/* GLOBAL RESET */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: var(--bg-main);
+    color: var(--text-primary);
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin-top: 0;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+p {
+    line-height: 1.6;
+}
+
+#root {
+    min-height: 100vh;
+    width: 100%;
+}
