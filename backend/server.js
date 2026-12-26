@@ -17,7 +17,7 @@ const app = express();
 app.use(cors({
     origin: [
         "http://localhost:5173",
-        "https://splitmate-gh0jkdinx-arpita7310-8610s-projects.vercel.app"
+        "https://splitmate-ashy.vercel.app"
     ],
     credentials: true
 }));
