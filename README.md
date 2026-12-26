@@ -1,13 +1,14 @@
+<div align="center" >
+<h1 >SplitMate </h1>
 
-<h1 align="center">SplitMate </h1>
+<h3>A MERN Stack Expense Management Application</h3>
 
-<h3 align="center">A MERN Stack Expense Management Application</h3>
+<p >   Simplify expense tracking, manage shared bills, and keep track of who owes whom. </p>
 
-<p align="center">   Simplify expense tracking, manage shared bills, and keep track of who owes whom. </p>
+**Live Demo**: https://splitmate-ashy.vercel.app
 
-<p align="center">   <a href="ADD_YOUR_VERCEL_LINK_HERE">Live Demo</a> 
+</div>
 
----
 
 ## About the Project
 
@@ -164,23 +165,29 @@ The frontend will run at:
 5. Register an account or log in to start using SplitMate.
 
 ---
+### 5. AI-Assisted Development – CodeZero
 
-## Live Demo
+CodeZero was used as an AI-powered development assistant during the development of SplitMate to organize the project, understand code relationships, identify issues, and improve the development workflow.
 
-Explore the deployed application:
+### Tasks Performed Using CodeZero
 
-\<p align="center">
-&#x20; \<a href="ADD_YOUR_VERCEL_LINK_HERE">
-&#x20;   \<strong>Visit SplitMate\</strong>
-&#x20; \</a>
-\</p>
+1. **Project Structure and Initialization:** Created the initial frontend and backend folder structures, initialized the backend using `npm init -y`, and set up the basic React frontend project.
+
+2. **Backend Connectivity and Debugging:** Examined connections between backend modules, including routes, controllers, and models, to identify and resolve integration issues.
+
+3. **Frontend–Backend API Integration:** Checked whether API requests from the frontend matched the corresponding backend endpoints and investigated integration errors.
+
+4. **Code Analysis and Limitation Identification:** Analyzed the codebase to identify implementation limitations, missing functionality, and areas requiring improvement.
+
+5. **Feature Planning:** Broke down application features, such as group expense management and expense splitting, into smaller and manageable development steps.
+
+6. **Code Review and Error Resolution:** Reviewed code, investigated errors, explored possible improvements, and planned solutions to development issues.
 
 ---
-
 ## Author
 
 **Arpita Sharma**
 
 MCA Student | Full Stack Developer | MERN Stack Enthusiast
 
-- GitHub: [ArpitaCoder](https://github.com/ArpitaCoder)
+GitHub: [ArpitaCoder](https://github.com/ArpitaCoder)
