@@ -1,11 +1,11 @@
-# SplitMate
 
-<h3 align="center">A MERN Stack Expense Management Application\</h3>
+<h1 align="center">SplitMate </h1>
 
-<p align="center">   Simplify expense tracking, manage shared bills, and keep track of who owes whom. \</p>
+<h3 align="center">A MERN Stack Expense Management Application</h3>
 
-<p align="center">   \<a href="ADD_YOUR_VERCEL_LINK_HERE">Live Demo\</a> 
-<a href="[https://github.com/ArpitaCoder/SplitMate](https://github.com/ArpitaCoder/SplitMate)">GitHub Repository\</a> </p>
+<p align="center">   Simplify expense tracking, manage shared bills, and keep track of who owes whom. </p>
+
+<p align="center">   <a href="ADD_YOUR_VERCEL_LINK_HERE">Live Demo</a> 
 
 ---
 
@@ -134,7 +134,7 @@ The backend will run at:
 
 `http://localhost:5000`
 
-### 3. Setup the Frontend
+### 4. Setup the Frontend
 
 Open a new terminal and navigate to the frontend directory:
 
