@@ -1,10 +1,11 @@
 # SplitMate
 
-\<h3 align="center">A MERN Stack Expense Management Application\</h3>
+<h3 align="center">A MERN Stack Expense Management Application\</h3>
 
-\<p align="center">   Simplify expense tracking, manage shared bills, and keep track of who owes whom. \</p>
+<p align="center">   Simplify expense tracking, manage shared bills, and keep track of who owes whom. \</p>
 
-\<p align="center">   \<a href="ADD_YOUR_VERCEL_LINK_HERE">Live Demo\</a> •   \<a href="[https://github.com/ArpitaCoder/SplitMate](https://github.com/ArpitaCoder/SplitMate)">GitHub Repository\</a> \</p>
+<p align="center">   \<a href="ADD_YOUR_VERCEL_LINK_HERE">Live Demo\</a> 
+<a href="[https://github.com/ArpitaCoder/SplitMate](https://github.com/ArpitaCoder/SplitMate)">GitHub Repository\</a> </p>
 
 ---
 
@@ -111,8 +112,11 @@ Navigate to the backend directory:
 cd backend
 npm install
 ```
+### 3. Configure Environment Variables
 
-Create a `.env` file inside the backend directory and configure the following variables:
+A .env.example file is provided inside the backend directory as a reference for the required environment variables.
+
+Create your own .env file by copying .env.example and configure the values:
 
 ```env
 PORT=5000
