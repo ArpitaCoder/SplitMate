@@ -15,7 +15,10 @@ const dashboardRoutes = require("./routes/dashboardRoutes");
 const app = express();
 
 app.use(cors({
-    origin: "http://localhost:5173",
+    origin: [
+        "http://localhost:5173",
+        "https://YOUR-VERCEL-DOMAIN.vercel.app"
+    ],
     credentials: true
 }));
 
